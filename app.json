@@ -13,7 +13,8 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.db8.experimentalreleaseandroidrenderingbug"
     },
     "android": {
       "adaptiveIcon": {
@@ -21,10 +22,35 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.db8.experimentalreleaseandroidrenderingbug"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "reactNativeReleaseLevel": "experimental"
+          },
+          "android": {
+            "reactNativeReleaseLevel": "experimental",
+            "enableProguardInReleaseBuilds": true,
+            "enableShrinkResourcesInReleaseBuilds": false
+          }
+        }
+      ],
+      [
+        "react-native-edge-to-edge",
+        {
+          "android": {
+            "parentTheme": "Material3Expressive.Dynamic",
+            "enforceNavigationBarContrast": false
+          }
+        }
+      ]
+    ]
   }
 }
