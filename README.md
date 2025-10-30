@@ -15,11 +15,6 @@
 4. `bun run android --device`
 5. Tap the `Navigate to Screen B` button and observe how Screen B renders properly when using the stable RN Release Level
 
-## GIFs 
-
-### Experimental Release Level
-![Experimental Release Level](experimental-rn.gif "Experimental Release Level")
-
-
-### Stable Release Level
-![Stable Release Level](stable-rn.gif "Stable Release Level")
+|Experimental RN + DISABLE_COMMIT_PAUSING_MECHANISM=true|Stable RN + DISABLE_COMMIT_PAUSING_MECHANISM=false     |
+| ------------- |:-------------:|
+| ![Experimental Release Level](experimental-rn.gif "Experimental Release Level")     | ![Stable Release Level](stable-rn.gif "Stable Release Level") |
